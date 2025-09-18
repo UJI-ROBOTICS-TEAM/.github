@@ -1,9 +1,18 @@
-## Hi there 👋
+# ¡Bienvenido al UJI ROBOTICS TEAM! 🤖
 
-**Here are some ideas to get you started:**
+Esta es la organización oficial de **UJI Robotics Team** en GitHub. Este espacio centraliza todos nuestros proyectos, facilita la colaboración entre miembros del equipo y nos permite gestionar de manera eficiente nuestro código, documentación y recursos.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+## **¿Te gustaría unirte al equipo?**
+
+Simplemente rellena el siguiente [cuestionario](https://forms.gle/5eBV4UhT7E9wHXE57), pronto contactaremos contigo.
+
+## **Nuestras redes**
+
+- [Página Web](https://ujirobotics.wixsite.com/ujiroboticsteam)
+- [Linkedin](https://es.linkedin.com/company/uji-robotics-team)
+- [Instagram](https://www.instagram.com/ujirobotics)
+
+## **Nuestros Proyectos**
+
+- [ASTI 2024](https://github.com/UJI-ROBOTICS-TEAM/asti2024)
+- ...
